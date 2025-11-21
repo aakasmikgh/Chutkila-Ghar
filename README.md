@@ -1,50 +1,115 @@
-# Welcome to your Expo app 👋
+# 📱 Nepali Chutkila App 🤣  
+A fun and lightweight **React Native (Expo)** app that displays Nepali *chutkila* (jokes).  
+The app is simple, fast, and designed for quick entertainment — perfect for daily laughs!
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+## 🚀 Features
+- 🎉 Large collection of Nepali chutkila  
+- ⚡ Built with Expo + React Native  
+- 📱 Simple and clean UI    
+- 🔄 Tap prev for previous jokes and next for new jokes 
+- 🪶 Very lightweight (local data, no API calls)
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🛠 Tech Stack
+- **React Native**
+- **Expo Router**
+- **TypeScript**
+- **Custom Constants (local jokes array)**
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📂 Folder Structure
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+jokes/
+│
+├── app/
+│   ├── _layout.tsx
+│   ├── +not-found.tsx
+│   ├── index.tsx
+│   └── jokes.tsx
+│
+├── assets/
+│   └── images/
+│       ├── adaptive-icon.png
+│       ├── favicon.png
+│       ├── icon.png
+│       └── splash-icon.png
+│
+├── constants/
+│   ├── colors.ts
+│   └── jokes.ts
+│
+├── .expo/
+├── .vscode/
+├── node_modules/
+├── app.json
+├── bun.lock
+├── eslint.config.js
+├── expo-env.d.ts
+├── package-lock.json
+├── package.json
+├── README.md (you are here)
+└── tsconfig.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 📦 Installation & Setup
 
-To learn more about developing your project with Expo, look at the following resources:
+```sh
+git clone <repo-url>
+cd jokes
+npm install        # or bun install / yarn install
+npm start          # expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## ▶️ Running the App
 
-Join our community of developers creating universal apps.
+**To run on mobile (recommended):**
+```sh
+npm start
+```
+Then scan the QR code using:
+- Expo Go (Android)
+- Expo Go (iOS)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 🧩 Screens Included
+
+| Screen          | Description                           |
+|-----------------|----------------------------------------|
+| `index.tsx`     | Home screen                            |
+| `jokes.tsx`     | Displays joke list                     |
+| `+not-found.tsx`| 404 fallback screen                    |
+| `_layout.tsx`   | Navigation layout using Expo Router    |
+
+---
+
+## 🔧 Customization
+All jokes are stored in:
+
+```
+constants/jokes.ts
+```
+
+Just update the exported array to add your own content.
+
+---
+
+## ❤️ Contributing
+Pull requests, suggestions, and improvements are welcome!
+
+---
+
+## ⭐ Support
+If you like this project, please give the repo a **star ⭐ on GitHub**.  
+It motivates me to build more apps!
+
+---
